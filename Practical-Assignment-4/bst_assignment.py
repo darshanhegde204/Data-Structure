@@ -126,3 +126,4 @@ btree.postorder(btree.root)
 
 print("\n\nThe minimum and maximum product IDs:")
 btree.find_min_max(btree.root)
+
